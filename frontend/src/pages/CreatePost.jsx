@@ -61,7 +61,7 @@ function CreatePost() {
         <div className="form-group">
           <label htmlFor="content">Content</label>
           <textarea
-            id="content" name="content" rows="14" required
+            id="content" name="content" rows="6" required
             placeholder="Write your post content here..."
             value={form.content} onChange={handleChange}
           />
